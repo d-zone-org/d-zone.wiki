@@ -18,4 +18,8 @@ While in the same command prompt window (or in a new one, as long as it's pointe
 
 The client files are all contained within the `web` folder, and need to be built with `npm run-script build`. After running that, you will have a file called `bundle.js` in `/web/static`. Upload everything in the `web` folder except the `script` folder to your web host.
 
-If everything works, the client should connect to the default server, generate a world, and receive live updates via websocket from the server. If it's not working, you can send me an email or catch me on Discord here: <https://discord.gg/0MvHMfHcTKUvE2kC>
+If everything works, the client should connect to the default server, generate a world, and receive live updates via websocket from the server.
+
+If it's stuck on "Connecting..." make sure that the port in your socket config is open.
+
+If you're having any other problems, you can send me an email or catch me on Discord here: <https://discord.gg/0MvHMfHcTKUvE2kC>
