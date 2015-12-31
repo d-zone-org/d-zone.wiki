@@ -10,7 +10,7 @@ Create a folder somewhere for D-Zone to live. Then, while in it, right click whi
 
 This will take a few minutes. You may see some warnings, this is okay. If you get an error and the package did not install, you may need to download the Visual C++ runtimes from Microsoft.
 
-Rename `discord-config-example.json` to `discord-config.json` and insert the login and server info for your Discord server(s). **You must specify _one_ `default` Discord server.** You can include multiple servers here, and as long as your bot can connect to them, they will be available for clients to view. You can password-protect a server from being viewed by a client by using the `password` property.
+Rename `discord-config-example.json` to `discord-config.json` and insert the login and server info for your Discord server(s). **You must specify _one_ `default` Discord server.** You can include multiple servers here, and as long as your bot can connect to them, they will be available for clients to view. You can password-protect a server from being viewed by a client by using the `password` property. If you want certain channels to be ignored, you can include the `ignoreChannels` property, which accepts an array of channel names and ignores any messages in those channels.
 
 Rename `socket-config-example.json` to `socket-config.json` and insert the IP and port you want to run the websocket on. If you're going to run the server on your computer, this would be [your IP](http://www.whatismyip.com/). The port can be almost anything you want, but I recommend `3000`. If you're behind a router, you may need to forward this port.
 
