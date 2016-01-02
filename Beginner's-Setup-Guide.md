@@ -16,7 +16,7 @@ Rename `socket-config-example.json` to `socket-config.json` and insert the IP an
 
 While in the same command prompt window (or in a new one, as long as it's pointed at your D-Zone folder) start the server with `npm start` or just `node index.js`
 
-The client files are all contained within the `web` folder, and need to be built with `npm run-script build`. After running that, you will have a file called `bundle.js` in `/web/static`. Upload everything in the `web` folder except the `script` folder to your web host.
+The client files are all contained within the `web` folder, and need to be built with `npm run-script build`. After running that, you will have a file called `bundle.js` in `/web/static`. Upload everything in the `web` folder except the `script` folder to your web host. _Do not_ remove the web folder from the package; the server component requires it.
 
 If everything works, the client should connect to the default server, generate a world, and receive live updates via websocket from the server.
 
