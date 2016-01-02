@@ -24,4 +24,4 @@ If it's stuck on "Connecting..." make sure that the port in your socket config i
 
 If you're having any other problems, you can send me an email or catch me on Discord here: <https://discord.gg/0MvHMfHcTKUvE2kC>
 
-Remember, this is still being developed! Check back for updates and keep your server up to date with `npm update` :grinning: Remember to re-build the `bundle.js` after updating!
+Remember, this is still being developed! Check back for updates and keep your server up to date with `npm update` :grinning: Remember to re-build the `bundle.js` and re-upload the web files after updating!
