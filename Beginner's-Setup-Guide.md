@@ -23,6 +23,7 @@ If everything works, the client should connect to the default server, generate a
 If it's stuck on "Connecting..." make sure that the port in your socket config is open.
 
 If you're having any other problems, you can send me an email or catch me on Discord here: <https://discord.gg/0MvHMfHcTKUvE2kC>
+Or, you can send me a friend request on Discord: **vegeta897#7583**
 
 Remember, this is still being developed! Check back for updates and keep your server up to date with `npm update` :grinning: Remember to re-build the `bundle.js` and re-upload the web files after updating!
 
