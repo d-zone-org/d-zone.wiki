@@ -10,7 +10,7 @@ Create a folder somewhere for D-Zone to live. Then, while in it, right click whi
 
 This will take a few minutes. You may see some warnings, this is okay. If you get an error and the package did not install, you may need to download the Visual C++ runtimes from Microsoft.
 
-Rename `discord-config-example.json` to `discord-config.json` and insert the login and server info for your Discord server(s). If you don't know your server ID, look in _Server Settings_ > _Widget_ in Discord.
+Rename `discord-config-example.json` to `discord-config.json` and insert the login and server info for your Discord server(s). If you are using a BOT account, you only need its token. For a normal account, you only need the email and password. If you don't know your server ID, look in _Server Settings_ > _Widget_ in Discord.
 
 **You must specify _one_ `default` Discord server.** You can include multiple servers here, and as long as your bot can connect to them, they will be available for clients to view. You can password-protect a server from being viewed by a client by using the `password` property ([see notes](#notes)). If you want certain channels to be ignored, you can include the `ignoreChannels` property, which accepts an array of channel names and ignores any messages in those channels.
 
