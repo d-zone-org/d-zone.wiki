@@ -4,11 +4,11 @@ First, you must [install Node](https://nodejs.org). I use the LTS release.
 
 To check that you have installed Node properly, open a command prompt and type `node -v`. It should tell you what version you have just installed. Also run `npm -v` to ensure this too was installed.
 
-Create a folder somewhere for D-Zone to live. Then, while in it, right click while holding Shift and choose "Open command window here". You could also browse to the folder manually in CMD if you know how. Then run this:
+Create a folder somewhere for D-Zone to live. This should probably be an empty folder. **Do _not_ download the D-Zone package from GitHub!** In the empty folder, right click while holding Shift and choose "Open command window here". You could also browse to the folder manually in CMD if you know how. Then run this:
 
 `npm install d-zone`
 
-This will take a few minutes. You may see some warnings, this is okay. If you get an error and the package did not install, you may need to download the Visual C++ runtimes from Microsoft.
+This will take a few minutes. You may see some warnings, this is okay. If you get an error and the package did not install, you may need to download the Visual C++ runtimes from Microsoft. If an error tells you it refuses to install as a dependency of itself, you did not read the previous paragraph closely enough.
 
 Rename `discord-config-example.json` to `discord-config.json` and insert the login and server info for your Discord server(s). If you are using a BOT account, you only need its token. For a normal account, you only need the email and password. If you don't know your server ID, look in _Server Settings_ > _Widget_ in Discord.
 
