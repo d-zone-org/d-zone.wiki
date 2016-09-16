@@ -1,4 +1,4 @@
-If you want to run D-Zone for your Discord server, you will need a computer to run the node server, and a web host to put the client files for people to see it. This guide is written for Windows, but much of it should be the same on other systems.
+If you want to run D-Zone for your Discord server, you will need a computer to run the node server, with a port open on your router for the websocket, and a web host to put the client files for people to see it. This guide is written for Windows, but much of it should be the same on other systems.
 
 First, you must [install Node](https://nodejs.org). I use the LTS release.
 
@@ -27,7 +27,7 @@ If it's stuck on "Connecting..." make sure that the port in your socket config i
 If you're having any other problems, you can send me an email or catch me on Discord here: <https://discord.gg/0MvHMfHcTKUvE2kC>
 Or, you can send me a friend request on Discord: **vegeta897#7583**
 
-Remember, this is still being developed! Check back for updates and keep your server up to date with `npm update` :grinning: Remember to re-build the `bundle.js` and re-upload the web files after updating!
+Remember, this is still being developed! Check back for updates! :grinning: To get the latest version, you will have to install a new instance in a new folder, copy over your configuration files, and build again.
 
 ### Notes
 
