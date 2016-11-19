@@ -8,7 +8,7 @@ Create a folder somewhere for D-Zone to live. This should probably be an empty f
 
 `npm install d-zone`
 
-This will take a few minutes. You may see some warnings, this is okay. If you get an error and the package did not install, you may need to download the Visual C++ runtimes from Microsoft. You also may need Python 2.7 installed. If an error tells you it refuses to install as a dependency of itself, you did not read the previous paragraph closely enough. If all goes well, you should now have a `node_modules` folder, which contains the `d-zone` folder. You can go into there and move everything up into your real d-zone folder.
+This will take a few minutes. You may see some warnings, this is okay. If you get an error and the package did not install, you may need to download the Visual C++ runtimes from Microsoft. You also may need Python 2.7 installed. If an error tells you it refuses to install as a dependency of itself, you did not read the previous paragraph closely enough. If all goes well, you should now have a `node_modules` folder, which contains the `d-zone` folder. Go into that folder and copy all of the contents back up into the folder you started with.
 
 Rename `discord-config-example.json` to `discord-config.json` and insert the login and server info for your Discord server(s). To get your bot's token, [go here](https://discordapp.com/developers/applications/me). If you aren't using a bot (you should use one), go google how to get your Discord token.  If you don't know your server ID, look in _Server Settings_ > _Widget_ in Discord.
 
