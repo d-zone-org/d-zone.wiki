@@ -1,14 +1,23 @@
-If you want to run D-Zone for your Discord server, you will need a computer to run the node server, with a port open on your router for the websocket, and a web host to put the client files for people to see it. This guide is written for Windows, but much of it should be the same on other systems.
+If you want to run D-Zone for your Discord server, **you will need the following**:
+
+* A computer to run the node server
+  * The computer you're on right now would be fine, or you can use a node.js hosting service
+* A port available on the node server for the websocket
+  * This means port forwarding on your router, like when you host a game server.
+* A web host or local host for the client files
+  * People tend to get stuck on this one, _please find a web host before proceeding_
+
+This guide is written for Windows, but much of it should be the same on other systems.
 
 First, you must [install Node](https://nodejs.org). I use the LTS release.
 
-To check that you have installed Node properly, open a command prompt and type `node -v`. It should tell you what version you have just installed. Also run `npm -v` to ensure this too was installed.
+To check that you have installed Node properly, open a command prompt and type `node -v`. It should tell you what version you have just installed. Also run `npm -v` to ensure this too was installed. If you're getting errors, you may need to reboot. If that still doesn't work, google how to add node and npm to your PATH variable.
 
-Create a folder somewhere for D-Zone to live. This should probably be an empty folder. **Do _not_ download the D-Zone package from GitHub!** In the empty folder, right click while holding Shift and choose "Open command window here". You could also browse to the folder manually in CMD if you know how. Then run this:
+Click the big green download button on D-Zone's GitHub page to download the ZIP. Inside is a folder called `d-zone-master`, extract it where you want. Then open that folder, and in an empty space right click while holding Shift and choose "Open command window here". You could also browse to the folder manually in CMD if you know how. Then run this:
 
-`npm install d-zone`
+`npm install`
 
-This will take a few minutes. You may see some warnings, this is okay. If you get an error and the package did not install, you may need to download the Visual C++ runtimes from Microsoft. You also may need Python 2.7 installed. If an error tells you it refuses to install as a dependency of itself, you did not read the previous paragraph closely enough. If all goes well, you should now have a `node_modules` folder, which contains the `d-zone` folder. Go into that folder and copy all of the contents back up into the folder you started with.
+This will take a few minutes. You may see some warnings, this is okay. If you get an error and the package did not install, you may need to download the Visual C++ runtimes from Microsoft. You also may need Python 2.7 installed. If all goes well, you should now have a `node_modules` folder.
 
 Rename `discord-config-example.json` to `discord-config.json` and insert the login and server info for your Discord server(s). To get your bot's token, [go here](https://discordapp.com/developers/applications/me). If you aren't using a bot (you should use one), go google how to get your Discord token.  If you don't know your server ID, look in _Server Settings_ > _Widget_ in Discord.
 
@@ -25,9 +34,8 @@ Open a browser tab and visit the URL where you uploaded `/web/index.html`. If ev
 If it's stuck on "Connecting..." make sure that the port in your socket config is open.
 
 If you're having any other problems, you can send me an email or catch me on Discord here: <https://discord.gg/0MvHMfHcTKUvE2kC>
-Or, you can send me a friend request on Discord: **vegeta897#7583**
 
-Remember, this is still being developed! Check back for updates! :grinning: To get the latest version, you will have to install a new instance in a new folder, copy over your configuration files, and build again.
+Remember, this is still being developed! Check back for updates! :grinning: To get the latest version, you will have to download and install a new instance in a new folder, copy over your configuration files, and build again.
 
 ### Notes
 
