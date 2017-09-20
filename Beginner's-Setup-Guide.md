@@ -36,7 +36,9 @@ While in the same command prompt window (or in a new one, as long as it's pointe
 ### Uploading
 The client files are all contained within the `web` folder, and need to be built with `npm run-script build`. After running that, you will have a file called `bundle.js` in `/web/static`. Upload everything in the `web` folder except the `script` folder to your web host. _Do not_ remove the web folder from the package; the server component requires it.
 
-Open a browser tab and visit the URL where you uploaded `/web/index.html`. If everything works, the client should connect to the default server, generate a world, and receive live updates via websocket from the server. If you see "Upgrade required" then you are typing in the wrong URL. _The websocket port is not to be visited in your browser!_ You simply need to visit the folder that you uploaded to your web host.
+Open a browser tab and visit the URL where you uploaded `/web/index.html`. If everything works, the client should connect to the default server, generate a world, and receive live updates via websocket from the server. 
+
+If you see **"Upgrade required"** then you are typing in the wrong URL. _The websocket port is not to be visited in your browser!_ You simply need to visit the folder that you uploaded to your web host.
 
 If it's stuck on "Connecting..." make sure that the port in your socket config is open.
 
