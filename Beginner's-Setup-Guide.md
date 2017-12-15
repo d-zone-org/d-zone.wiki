@@ -42,7 +42,7 @@ If you see **"Upgrade required"** then you are typing in the wrong URL. _The web
 
 If it's stuck on "Connecting..." make sure that the port in your socket config is open.
 
-If you're having any other problems, you can send me an email or catch me on Discord here: <https://discord.gg/0MvHMfHcTKUvE2kC>
+If you're having any other problems, you can catch me on Discord here: <https://discord.gg/0MvHMfHcTKUvE2kC>
 
 Remember, this is still being developed! Check back for updates! :grinning: To get the latest version, you will have to download and install a new instance in a new folder, copy over your configuration files, and build again.
 
