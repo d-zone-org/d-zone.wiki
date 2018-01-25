@@ -21,7 +21,7 @@ Changes to this file do not require running `build` again
   ]
 }
 ```
-## Property list
+## Properties
 * `token` _string, required_ - Your bot's token, found [here](https://discordapp.com/developers/applications/me)
 * `servers` _array, required_ - An array of [server objects](#server-object) to make accessible to D-Zone. Your bot must already be in these servers.
 
@@ -36,7 +36,17 @@ Changes to this file do not require running `build` again
 
 # Socket
 `socket-config.json`
-
+Changes to this file require running `build` again and re-uploading `bundle.js`
+## Sample
+```json
+{
+  "address": "192.168.0.1",
+  "port": "3000"
+}
+```
+## Properties
+* `address` _string, required_ - The IP of the server or computer that is running `npm start`. This must be an external IP if your D-Zone is to be viewed by the rest of the internet, or any computer outside of the server's local network
+* `port` _string, required_ - The port number for the websocket to run on. This port must not be in use by any other application, and must be accessible from outside traffic (check port-forwarding on your router). It is recommended that you use a number above 3000 to avoid reserved ports.
 
 # Misc
 `misc-config.json`
