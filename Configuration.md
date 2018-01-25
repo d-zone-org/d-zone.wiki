@@ -35,7 +35,7 @@ Changes to this file do not require running `build` again
 * `alias` _string, optional_ - Change the name of your server as it appears in D-Zone
 
 # Socket
-`socket-config.json`
+`socket-config.json`  
 Changes to this file require running `build` again and re-uploading `bundle.js`
 ## Sample
 ```json
@@ -49,4 +49,35 @@ Changes to this file require running `build` again and re-uploading `bundle.js`
 * `port` _string, required_ - The port number for the websocket to run on. This port must not be in use by any other application, and must be accessible from outside traffic (check port-forwarding on your router). It is recommended that you use a number above 3000 to avoid reserved ports.
 
 # Misc
-`misc-config.json`
+`misc-config.json`  
+Changes to this file require running `build` again and re-uploading `bundle.js`  
+The existence of this file and all properties within is optional
+## Sample
+```json
+{
+  "textbox": {
+    "maxWidth": 96,
+    "linesPerPage": 4,
+    "scrollSpeeds": [
+      [0, 3],
+      [75, 2],
+      [150, 1]
+    ],
+    "pageDelay": 5,
+    "finalDelay": 30,
+    "openTime": 10,
+    "closeTime": 8,
+    "bgColor": "rgba(0, 0, 0, 0.7)"
+  }
+}
+```
+## Properties
+* `textbox` *object* - Parameters related to chat message text boxes
+    * `maxWidth` *integer* - Maximum width (in pixels) of text boxes. Do not set this below `16`
+    * `linesPerPage` *integer* - Maximum number of lines on each page of text before the box is cleared and the next page continues
+    * `scrollSpeeds` *array* - Contains integer 2-tuples ( `[0,3]` ) indicating scroll speed for a minimum message length. The speed is measured in number of ticks per character (1 tick is 1/60th of a second), so a higher number means slower speed. Do not use decimals or `0`. For example, `[0,3]` means for any message greater or equal to length `0` (which is every message), use tick speed `3`. Adding [50,2] to the list means that if the message is `50` or more characters, tick speed `2` will be used instead.
+    * `pageDelay` *integer* - Multiplier for scroll speed when the end of a page is reached. For example, if a message is scrolling at speed `2` and the `pageDelay` is `5`, there will be a `10` tick pause at the end of each page, except for the last page.
+    * `finalDelay` *integer* - Multiplier for scroll speed when the end of the message is reached. This works the same as `pageDelay` except only occurs after the last of the message has appeared.
+    * `openTime` *integer* - Duration of the text box opening animation in ticks (1 tick is 1/60th of a second)
+    * `closeTime` *integer* - Duration of the text box closing animation in ticks
+    * `bgColor` *rgba string* - Background color of the text box. This must be an `rgba` string in the format of `rgba(255, 255, 255, 1)`, which represents Red, Green, Blue, and Opacity. Opacity can be decimal value from 0-1.
