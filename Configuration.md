@@ -1,7 +1,7 @@
 #### Configuration Files
-* [Discord](#Discord)
-* [Socket](#Socket)
-* [Misc](#Misc)
+* [Discord](#discord)
+* [Socket](#socket)
+* [Misc](#misc)
 
 # Discord
 `discord-config.json`  
