@@ -3,6 +3,8 @@
 * [Socket](#socket)
 * [Misc](#misc)
 
+***
+
 # Discord
 `discord-config.json`  
 Changes to this file do not require running `build` again
