@@ -1,3 +1,8 @@
+#### Configuration Files
+* [Discord](#Discord)
+* [Socket](#Socket)
+* [Misc](#Misc)
+
 # Discord
 `discord-config.json`  
 Changes to this file do not require running `build` again
@@ -16,7 +21,7 @@ Changes to this file do not require running `build` again
 ```
 ## Property list
 * `token` _string, required_ - Your bot's token, found [here](https://discordapp.com/developers/applications/me)
-* `servers` _array, required_ - An array of [server objects](https://github.com/vegeta897/d-zone/wiki/Configuration#server-object) to make accessible to D-Zone. Your bot must already be in these servers.
+* `servers` _array, required_ - An array of [server objects](#server-object) to make accessible to D-Zone. Your bot must already be in these servers.
 
 ### Server object
 * `id` _string, required_ - The snowflake ID of the server. This can be found in Discord under *Server Settings > Widget*
