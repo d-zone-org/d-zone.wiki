@@ -25,7 +25,7 @@ This will take a few minutes. You may see some warnings, this is okay. If you ge
 ### Configuration
 Rename `discord-config-example.json` to `discord-config.json` and insert the login and server info for your Discord server(s). To get your bot's token, [go here](https://discordapp.com/developers/applications/me). If you aren't using a bot (you should use one), go google how to get your Discord token.  If you don't know your server ID, look in _Server Settings_ > _Widget_ in Discord.
 
-**You must specify _one_ `default` Discord server.** You can include multiple servers here, and as long as your bot can connect to them, they will be available for clients to view. You can password-protect a server from being viewed by a client by using the `password` property ([see notes](#notes)). If you want certain channels to be ignored, you can include the `ignoreChannels` property, which accepts an array of channel names or IDs, and ignores any messages in those channels. Alternatively, you can use the `listenChannels` property which works the same way but serves as a whitelist instead, so your bot will only relay messages in those channels. Finally, you can add an `alias` property to specify a custom name for the server instead of the actual server name.
+**You must specify _one_ `default` Discord server.** You can include multiple servers here, and as long as your bot can connect to them, they will be available for clients to view. You can password-protect a server from being viewed by a client by using the `password` property ([see notes](#notes)). Check the [Configuration](https://github.com/vegeta897/d-zone/wiki/Configuration) reference for more info.
 
 If you want an easier way to automatically include all servers your bot resides in, simply put your bot's token in `discord-config.json` and then run `Update Configuration.bat`. If you already have servers in your config with optional parameters, they will not be overwritten.
 
@@ -41,6 +41,8 @@ Open a browser tab and visit the URL where you uploaded `/web/index.html`. If ev
 If you see **"Upgrade required"** then you are typing in the wrong URL. _The websocket port is not to be visited in your browser!_ You simply need to visit the folder that you uploaded to your web host.
 
 If it's stuck on "Connecting..." make sure that the port in your socket config is open.
+
+You can tweak the message box parameters by editing `misc-config.json`. Check the [Misc Config](https://github.com/vegeta897/d-zone/wiki/Configuration#misc) reference for details.
 
 If you're having any other problems, you can catch me on Discord here: <https://discord.gg/0MvHMfHcTKUvE2kC>
 
