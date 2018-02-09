@@ -4,4 +4,4 @@ Welcome to the D-Zone wiki!
 
 [Configuration](https://github.com/vegeta897/d-zone/wiki/Configuration)
 
-[2015 Development Retrospective](https://vegeta897.tumblr.com/post/170004940963/d-zone-2015-retrospective)
+[2015 Development Retrospective](https://medium.com/@vegeta897/d-zone-2015-retrospective-3671b0f9306c)
