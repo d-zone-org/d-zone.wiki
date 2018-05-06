@@ -8,7 +8,7 @@
 # Discord
 `discord-config.json`  
 Changes to this file do not require running `build` again
-## Sample
+
 ```json
 {
   "token": "aT4SfVx09_44i9obsw34gJ.45zxjg_JEDOR_n-mgROER-IEri9obsw3",
@@ -41,7 +41,7 @@ Changes to this file do not require running `build` again
 # Socket
 `socket-config.json`  
 Changes to this file require running `build` again and re-uploading `bundle.js`
-## Sample
+
 ```json
 {
   "address": "192.168.0.1",
@@ -56,7 +56,7 @@ Changes to this file require running `build` again and re-uploading `bundle.js`
 `misc-config.json`  
 Changes to this file require running `build` again and re-uploading `bundle.js`  
 The existence of this file and all properties within is optional
-## Sample
+
 ```json
 {
   "textbox": {
