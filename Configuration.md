@@ -12,6 +12,8 @@ Changes to this file do not require running `build` again
 ```json
 {
   "token": "aT4SfVx09_44i9obsw34gJ.45zxjg_JEDOR_n-mgROER-IEri9obsw3",
+  "url": "http://pixelatomy.com/dzone",
+  "infoCommand": "!d-zone",
   "servers": [
     {
       "id": "1234567891234567",
@@ -24,6 +26,8 @@ Changes to this file do not require running `build` again
 ## Properties
 * `token` _string, required_ - Your bot's token, found [here](https://discordapp.com/developers/applications/me)
 * `servers` _array, required_ - An array of [server objects](#server-object) to make accessible to D-Zone. Your bot must already be in these servers.
+* `url` _string, optional_ - The site URL where the simulation can be viewed. This is where you will uploaded the web files.
+* `infoCommand` _string, optional_ - The bot will respond to this command with the site URL specified in `url` above. The server ID parameter will automatically be appended to the URL.
 
 ### Server object
 * `id` _string, required_ - The snowflake ID of the server. This can be found in Discord under *Server Settings > Widget*
