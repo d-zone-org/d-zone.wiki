@@ -7,7 +7,7 @@
 ***
 
 # Token
-Set in your system's environment variables, or with `.env`
+Set in your system's environment variables, or with `.env`  
 A variable named `token` should contain your Discord bot's authentication token, found [here](https://discordapp.com/developers/applications/me).
 
 # Discord
