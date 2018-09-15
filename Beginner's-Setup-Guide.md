@@ -6,7 +6,7 @@ If you want to run D-Zone for your Discord server, **you will need the following
 * A port available on the node server for the websocket
   * This means port forwarding on your router, like when you host a game server.
 * A web host or local host for the client files
-  * **Important:** The page must be served over `http`, not `https`. SSL support is coming some time in the future.
+  * If hosting on HTTPS, you will need to provide an SSL certificate
   * People tend to get stuck on this one, _please find a web host before proceeding_.
 
 This guide is written for Windows, but much of it should be the same on other systems.
@@ -25,11 +25,13 @@ This will take a few minutes. You may see some warnings, this is okay. If you ge
 ### Configuration
 Create or set an environment variable called `token` to your bot's token. If you don't know how or don't want to use environment variables, create a file called `.env` in the project root with the text `token=your_token_here`. To get your bot's token, [go here](https://discordapp.com/developers/applications/me). If you aren't using a bot (you should use one), go google how to get your Discord token.
 
+If you are hosting on HTTPS (recommended), you need to also set your `cert` and `key` variables to the full paths of your certificates (*e.g. on Ubuntu* `/etc/letsencrypt/live/example.com/fullchain.pem` and `/etc/letsencrypt/live/example.com/privkey.pem`). These can also be set in the `.env` file. Make sure node will have read permission for these files.
+
 Rename `discord-config-example.json` to `discord-config.json` and insert the info for your Discord server(s). If you don't know your server ID, look in _Server Settings_ > _Widget_ in Discord. **You must specify _one_ `default` Discord server.** You can include multiple servers here, and as long as your bot can connect to them, they will be available for clients to view. You can password-protect a server from being viewed by a client by using the `password` property ([see notes](#notes)). Check the [Configuration](https://github.com/vegeta897/d-zone/wiki/Configuration) reference for more info.
 
 If you want an easier way to automatically include all servers your bot resides in, simply define your token (see above) and then run `Update Configuration.bat`. If you already have servers in your config with optional parameters, they will not be overwritten.
 
-Rename `socket-config-example.json` to `socket-config.json` and insert the IP and port you want to run the websocket on. If you're going to run the server on your computer, this would be [your IP](http://www.whatismyip.com/). The port can be almost anything you want, but I recommend `3000`. If you're behind a router, you may need to forward this port.
+Rename `socket-config-example.json` to `socket-config.json` and insert the address and port you want to run the websocket on. If you're going to run the server on your computer, this would be [your IP](http://www.whatismyip.com/). The port can be almost anything you want, but I recommend `3000`. If you're behind a router, you may need to forward this port. If you are using HTTPS, set `secure` to `true`. **Make sure the address matches your certificate name if using HTTPS.** An IP address won't work with your certificate.
 
 While in the same command prompt window (or in a new one, as long as it's pointed at your D-Zone folder) start the server with `npm start` or just `node index.js`
 
