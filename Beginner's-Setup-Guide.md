@@ -6,7 +6,7 @@ If you want to run D-Zone for your Discord server, **you will need the following
 * A port available on the node server for the websocket
   * This means port forwarding on your router, like when you host a game server.
 * A web host or local host for the client files
-  * If hosting on HTTPS, you will need to provide an SSL certificate
+  * If hosting on HTTPS, you will need to provide an SSL certificate (try [Let's Encrypt](https://letsencrypt.org/))
   * People tend to get stuck on this one, _please find a web host before proceeding_.
 
 This guide is written for Windows, but much of it should be the same on other systems.
