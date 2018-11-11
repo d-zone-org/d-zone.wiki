@@ -1,6 +1,6 @@
 ### Heroku
 
-For a simple setup, try free Deployment on Heroku
+For a simple setup, try free deployment on Heroku
 
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/vegeta897/d-zone/tree/heroku)
 
