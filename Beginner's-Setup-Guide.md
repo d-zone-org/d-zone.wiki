@@ -1,3 +1,11 @@
+### Heroku
+
+For a simple setup, try free Deployment on Heroku
+
+[![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/vegeta897/d-zone/tree/heroku)
+
+Otherwise, read on.
+
 ### Requirements
 If you want to run D-Zone for your Discord server, **you will need the following**:
 
