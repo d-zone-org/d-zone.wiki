@@ -38,7 +38,6 @@ Set the env variable or make a .env file in the d-zone folder and add the follow
 token=yourtokenhere
 ```
 Change `yourtokenhere` to the correct bot token that you can get [here](https://discordapp.com/developers/applications/me). 
-If you aren't using a bot (you should use one), go google how to get your Discord token.
 
 ## Configure discord-config.json
 Copy and rename the `discord-config-example.json` to `discord-config.json` and set the default d-zone server:
@@ -78,7 +77,7 @@ If you don't want to use a password for a server remove the line as followed:
 ```
 
 ### Easy update discord-config.json
-If you want an easier way to automatically include all servers your bot resides in, simply after you added your [bot token](https://github.com/vegeta897/d-zone/wiki/Setup-Guide-Linux#Configuration) and then run the update script by doing: `./update-configuration.sh`. If you already have servers in your config with optional parameters, they will not be overwritten.
+If you want an easier way to automatically include all servers your bot resides in, simply after you added your [bot token](https://github.com/vegeta897/d-zone/wiki/Setup-Guide-Linux#configure-token) and then run the update script by doing: `./update-configuration.sh`. If you already have servers in your config with optional parameters, they will not be overwritten.
 
 Re-run this command whenever a new server has joined, or has left.
 
@@ -94,7 +93,7 @@ The following should be present:
   "secure": false
 }
 ```
-Make sure to use the domain or ip corresponding to what is filled in [here](https://github.com/vegeta897/d-zone/wiki/Setup-Guide-Linux#Configure-token)
+Make sure to use the domain or ip corresponding to what is filled in [here](https://github.com/vegeta897/d-zone/wiki/Setup-Guide-Linux#configure-discord-configjson)
 
 After filling in the socket-config.json, run the following command to generate the bundle.js:
 `npm run-script build`
