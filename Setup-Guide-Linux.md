@@ -33,7 +33,7 @@ If all goes well, you should now have a `node_modules` folder.
 You can update D-Zone now by just typing `git pull`.
 
 ## Configure token
-Set the env variable or make a .env file in the d-zone folder and add the following:
+Set the env variable or make a `.env` file in the d-zone folder and add the following:
 ```
 token=yourtokenhere
 ```
@@ -93,15 +93,15 @@ The following should be present:
   "secure": false
 }
 ```
-Make sure to use the domain or ip corresponding to what is filled in [here](https://github.com/vegeta897/d-zone/wiki/Setup-Guide-Linux#configure-discord-configjson)
+Make sure to use the domain or ip corresponding to what is filled in [here](https://github.com/vegeta897/d-zone/wiki/Setup-Guide-Linux#configure-discord-configjson).
 
 After filling in the socket-config.json, run the following command to generate the bundle.js:
-`npm run-script build`
+`npm run-script build`.
 
 Only repeat this when the socket-config.json has changed.
 
 ## Webhosting
-To serve the view of D-Zone, a web server needs to be setup. In this instruction nginx is used. Because nginx is best for static websites like D-Zone and is generally faster then Apache2.
+To serve the view of D-Zone, a web server needs to be setup. In this instruction nginx is used. Because nginx is best for static websites like D-Zone, and is generally faster then Apache2.
 
 ### Install nginx
 ```
@@ -128,7 +128,7 @@ Check trough your webbrowser if d-zone is running.
 # Running D-Zone with HTTPS
 If you are hosting with HTTPS enabled (recommended), you need to also set your `cert` and `key` variables to the full paths of your certificates. To this, it's recommanded to use [certbot](https://certbot.eff.org/). Just follow the instructions and check if HTTPS is indeed working.
 
-To make D-Zone work with HTTPS, set the following in the .env file:
+To make D-Zone work with HTTPS, set the following in the `.env` file:
 ```
 token=yourtokenhere
 cert=/etc/letsencrypt/live/yourdomain.com/fullchain.pem
@@ -159,6 +159,54 @@ Lastly, change in discord-config.json the HTTP url to HTTPS.
 ```
 Again, repeat `npm run-script build` and restart D-Zone. If you visit it on HTTPS it should work still.
 
+# Running as a Service
+To keep D-Zone running, a proces manager needs to be used so it can continue to run after the terminal session has been closed.
+## pm2
+Install pm2 by doing:
+```
+npm install pm2@latest -g
+```
+To start D-Zone with pm2 type the following once:
+```
+pm2 start npm -- start --name=D-Zone
+```
+Type the following to start D-Zone when the system start:
+```
+pm2 startup
+pm2 save
+```
+[Documenation about pm2](https://pm2.keymetrics.io/docs/usage/quick-start/).
+## Systemd
+`nano /etc/systemd/system/d-zone.service`
+Then type the following:
+```
+[Unit]
+Description=D-Zone
+
+[Service]
+WorkingDirectory=/home/user/d-zone/
+ExecStart=/usr/bin/npm start
+Type=simple
+Restart=on-failure
+StandardOutput=syslog 
+StandardError=syslog
+SyslogIdentifier=D-Zone
+
+[Install]
+WantedBy=multi-user.target
+```
+Change the WorkingDirectory to the directory where the D-Zone project is located.
+To start it type:
+```
+systemctl daemon-reload
+systemctl start d-zone.service
+```
+To start D-Zone with the system, type the following:
+```
+systemctl deamon-reload
+systemctl enable d-zone.service
+```
+[Documenation about systemd](https://wiki.archlinux.org/index.php/systemd).
 # Notes
 Respect the privacy of the users in your Discord server. By creating a D-Zone for your server without a password, you are allowing anyone with the URL to view any conversations your bot has permission to see.
 
