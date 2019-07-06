@@ -26,8 +26,7 @@ It's suggested to use git, as this is already installed and is easier to update 
 git clone https://github.com/vegeta897/d-zone
 cd d-zone
 ```
-Then install the node modules that are needed to run d-zone:
-```npm install --no-optional```
+Then install the node modules that are needed to run d-zone: `npm install --no-optional`
 If all goes well, you should now have a `node_modules` folder.
 
 You can update D-Zone now by just typing `git pull`.
@@ -77,7 +76,7 @@ If you don't want to use a password for a server remove the line as followed:
 ```
 
 ### Easy update discord-config.json
-If you want an easier way to automatically include all servers your bot resides in, simply after you added your [bot token](https://github.com/vegeta897/d-zone/wiki/Setup-Guide-Linux#configure-token) and then run the update script by doing: `./update-configuration.sh`. If you already have servers in your config with optional parameters, they will not be overwritten.
+If you want an easier way to automatically include all servers your bot resides in, simply after you added your [bot token](https://github.com/vegeta897/d-zone/wiki/Setup-Guide-(Linux)#configure-token) and then run the update script by doing: `./update-configuration.sh`. If you already have servers in your config with optional parameters, they will not be overwritten.
 
 Re-run this command whenever a new server has joined, or has left.
 
@@ -93,7 +92,7 @@ The following should be present:
   "secure": false
 }
 ```
-Make sure to use the domain or ip corresponding to what is filled in [here](https://github.com/vegeta897/d-zone/wiki/Setup-Guide-Linux#configure-discord-configjson).
+Make sure to use the domain or ip corresponding to what is filled in [here](https://github.com/vegeta897/d-zone/wiki/Setup-Guide-(Linux)#configure-discord-configjson).
 
 After filling in the socket-config.json, run the following command to generate the bundle.js:
 `npm run-script build`.
