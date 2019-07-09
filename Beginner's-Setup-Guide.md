@@ -18,9 +18,7 @@ If you want to run D-Zone for your Discord server, **you will need the following
   * People tend to get stuck on this one, _please find a web host before proceeding_.
   * If you're on Linux, you can use NGINX as described in [this guide for Linux](https://github.com/vegeta897/d-zone/wiki/Setup-Guide-(Linux))
 
-This guide is written for Windows, but much of it should be the same on other systems.
-
-My friend Macley has written a [Linux-specific guide](https://github.com/vegeta897/d-zone/wiki/Setup-Guide-(Linux)) which includes self-hosting the web files.
+This guide is written for Windows, but much of it should be the same on other systems. My friend Macley has written [Linux-specific](https://github.com/vegeta897/d-zone/wiki/Setup-Guide-(Linux)) and [Windows-specific](https://github.com/vegeta897/d-zone/wiki/Setup-Guide-(Windows)) guides which include self-hosting the web files.
 
 First, you must [install Node](https://nodejs.org). I use the LTS release.
 
