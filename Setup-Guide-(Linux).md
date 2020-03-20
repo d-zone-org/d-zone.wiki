@@ -81,7 +81,7 @@ If you want an easier way to automatically include all servers your bot resides 
 Re-run this command whenever a new server has joined, or has left.
 
 ## Configure discord-config.json
-Check if the port the websocket will run on is free with: `nc -l 3000`. Change 3000 to any port you wish to use. If `nc: Address already in use` doesn't show up in a few seconds, it's free.
+Check if the port the websocket will run on is free with: `sudo lsof -i -P -n | grep LISTEN | grep :3000`. Change 3000 to any port you wish to use. If nothing shows up, it's free.
 Copy and rename the `socket-config-example.json` to `socket-config.json`.
 
 The following should be present:
