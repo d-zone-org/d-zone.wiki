@@ -35,6 +35,7 @@ Changes to this file do not require running `build` again
 ### Server object
 * `id` _string, required_ - The snowflake ID of the server. This can be found in Discord under *Server Settings > Widget*
 * `default` _boolean, required once_ - This property must exist and equal `true` for exactly **one** server in your `servers` array. It determines which server comes up by default for a new visitor.
+* `hideOffline` _boolean_ - Set this to `true` to hide offline users from the server. Users who go offline or come online while viewing the simulation will disappear or reappear as needed. Recommended for larger servers.
 * `password` _string, optional_ - Adding this property will prompt the user for a password when connecting
 * `ignoreChannels` _array, optional_ - Ignore messages in these channels. You can use channel IDs or names. Can **not** be used together with `listenChannels`
 * `listenChannels` _array, optional_ - Listen to messages only in these channels. You can use channel IDs or names. Can **not** be used together with `ignoreChannels`
