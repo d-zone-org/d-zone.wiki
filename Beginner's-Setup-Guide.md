@@ -4,6 +4,12 @@ For a simple setup, try free deployment on Heroku
 
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/vegeta897/d-zone/tree/heroku)
 
+### Docker
+
+For a docker container setup with SSL, you can use this one created by [Griefed](https://github.com/Griefed):
+* https://github.com/Griefed/docker-D-Zone
+* https://hub.docker.com/r/griefed/d-zone
+
 Otherwise, read on.
 
 ### Requirements
@@ -12,7 +18,7 @@ If you want to run D-Zone for your Discord server, **you will need the following
 * A computer to run the node server
   * The computer you're on right now would be fine, or you can use a node.js hosting service.
 * A port available on the node server for the websocket
-  * This means port forwarding on your router, like when you host a game server.
+  * This usually means port forwarding on your router, like when you host a game server.
 * A web host or local host for the client files
   * If hosting on HTTPS, you will need to provide an SSL certificate (try [Let's Encrypt](https://letsencrypt.org/))
   * People tend to get stuck on this one, _please find a web host before proceeding_.
