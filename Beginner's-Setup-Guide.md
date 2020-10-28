@@ -1,3 +1,7 @@
+### Privileged Intents Required
+
+D-Zone relies on using the full member list as well as presence updates from the Discord API. These are [privileged intents](https://cdn.discordapp.com/attachments/770942379679023154/771001019705983016/unknown.png) that must be enabled in your [bot application page](https://discord.com/developers/applications). These intents are unrestricted if your bot is in less than 100 servers.
+
 ### Heroku
 
 For a simple setup, try free deployment on Heroku
