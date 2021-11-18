@@ -1,6 +1,8 @@
-### Privileged Intents Required
+### Privileged Intents and Permissions Required
 
-D-Zone relies on using the full member list as well as presence updates from the Discord API. These are [privileged intents](https://cdn.discordapp.com/attachments/770942379679023154/771001019705983016/unknown.png) that must be enabled in your [bot application page](https://discord.com/developers/applications). These intents are unrestricted if your bot is in less than 100 servers.
+D-Zone relies on using the full member list as well as presence updates and message content from the Discord API. These are [privileged intents](https://cdn.discordapp.com/attachments/209177876975583232/910702852790431794/unknown.png) that must be enabled in your [bot application page](https://discord.com/developers/applications). These intents are unrestricted if your bot is in less than 100 servers.
+
+When adding the D-Zone bot to a server, make sure it has at least the `View Channels` permission. It should also have `Send Messages` to be able to respond to commands. No other permissions are required.
 
 ### Heroku
 
