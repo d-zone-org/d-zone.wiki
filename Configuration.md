@@ -39,7 +39,7 @@ Changes to this file do not require running `build` again
 * `password` _string, optional_ - Adding this property will prompt the user for a password when connecting
 * `ignoreChannels` _array, optional_ - Ignore messages in these channels. You can use channel IDs or names. Can **not** be used together with `listenChannels`
 * `listenChannels` _array, optional_ - Listen to messages only in these channels. You can use channel IDs or names. Can **not** be used together with `ignoreChannels`
-* `ignoreUsers` _array, optional_ - Ignore messages from these users. User IDs must be used.
+* `ignoreUsers` _array, optional_ - Ignore messages from these users, and do not include them in the simulation. User IDs must be used.
 * `alias` _string, optional_ - Change the name of your server as it appears in D-Zone
 
 # Socket
